@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "engineName": "Hydrogen Engine",
+  "engineVersion": "V1.0",
+  "approvalStatus": "pending_project_review",
+  "abstractionLevel": "logical",
+  "principles": [
+    "microkernel",
+    "plugin-based design"
+  ],
+  "nodes": [
+    {
+      "id": "kernel",
+      "role": {
+        "en": "Provides the plugin runtime foundation",
+        "zh": "提供插件运行基础"
+      }
+    },
+    {
+      "id": "world",
+      "role": {
+        "en": "Maintains and evolves world state",
+        "zh": "维护与演进世界状态"
+      }
+    },
+    {
+      "id": "mind",
+      "role": {
+        "en": "Organizes autonomous character behavior",
+        "zh": "组织角色的自主行为"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "world-to-mind",
+      "source": "world",
+      "target": "mind",
+      "kind": "logical-information-flow",
+      "label": {
+        "en": "World State",
+        "zh": "世界状态"
+      }
+    },
+    {
+      "id": "mind-to-world",
+      "source": "mind",
+      "target": "world",
+      "kind": "logical-information-flow",
+      "label": {
+        "en": "Action Proposals",
+        "zh": "行动提议"
+      }
+    }
+  ],
+  "views": [
+    {
+      "id": "01-system-context",
+      "en": "assets/architecture/01-system-context-en.svg",
+      "zh": "assets/architecture/01-system-context-zh.svg"
+    },
+    {
+      "id": "02-logical-architecture",
+      "en": "assets/architecture/02-logical-architecture-en.svg",
+      "zh": "assets/architecture/02-logical-architecture-zh.svg"
+    },
+    {
+      "id": "03-plugin-architecture",
+      "en": "assets/architecture/03-plugin-architecture-en.svg",
+      "zh": "assets/architecture/03-plugin-architecture-zh.svg"
+    },
+    {
+      "id": "04-world-mind",
+      "en": "assets/architecture/04-world-mind-en.svg",
+      "zh": "assets/architecture/04-world-mind-zh.svg"
+    }
+  ]
+}

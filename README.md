@@ -18,9 +18,7 @@ Building upon this foundation, Hydrogen Engine explores continuously evolving wo
 
 A 100-second commemorative short film documenting the first 100 days of Hydrogen Engine's development.
 
-[![FOUNDATION — 100 Days](assets/foundation/foundation-cover-en.jpg)](assets/foundation/foundation-100-days-en.mp4)
-
-[Watch the English film](assets/foundation/foundation-100-days-en.mp4) · [中文版](assets/foundation/foundation-100-days-zh.mp4)
+<!-- Insert the final English MP4 here using GitHub's web editor attachment upload. Keep the generated video URL alone in its paragraph. -->
 
 ## Design Principles
 

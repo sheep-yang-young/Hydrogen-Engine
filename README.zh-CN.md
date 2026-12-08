@@ -18,7 +18,11 @@ Hydrogen Engine 是氢工作室自主研发的微内核引擎，以高度精简�
 
 一部时长 100 秒的纪念短片，记录 Hydrogen Engine 首个百日的研发历程。
 
-<!-- 在此处通过 GitHub 网页编辑器上传最终中文版 MP4，生成的视频附件地址单独占一段。 -->
+
+
+https://github.com/user-attachments/assets/24dc2407-4692-4cfc-b9be-6d146d09f492
+
+
 
 ## 设计原则
 

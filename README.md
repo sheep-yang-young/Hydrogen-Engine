@@ -1,101 +1,101 @@
 # Hydrogen Engine
 
-**Hydrogen Studio's first independently developed, fully plugin-based microkernel engine**
+**氢工作室首款自研全插件化微内核引擎**
 
-`V1.0` · `Development Milestone` · `Active Development`
+`V1.0` · `研发里程碑` · `持续开发中`
 
-[简体中文](README.zh-CN.md) · [Public Architecture](docs/architecture.md)
-
----
-
-## Overview
-
-Hydrogen Engine is an in-house microkernel engine built on a minimal core and a fully plugin-based architecture. By decoupling foundational runtime infrastructure from concrete domain capabilities, the engine enables modular composition and on-demand extensibility.
-
-Building upon this foundation, Hydrogen Engine explores continuously evolving worlds and autonomous character behavior, establishing the technical groundwork for next-generation interactive experiences.
-
-## FOUNDATION — 100 Days
-
-A 100-second commemorative short film documenting the first 100 days of Hydrogen Engine's development.
-
-
-
-https://github.com/user-attachments/assets/aba0fff1-ad98-4937-b2aa-74650e1d0de3
-
-
-
-## Design Principles
-
-| Principle              | Architectural Direction                                                                                    |
-| ---------------------- | ---------------------------------------------------------------------------------------------------------- |
-| **Microkernel**        | Minimizes core responsibilities, decoupling foundational runtime infrastructure from concrete capabilities |
-| **Fully Plugin-Based** | Treats plugins as the primary unit for capability extension, composition, and evolution                    |
-| **Modular Isolation**  | Enforces clear responsibility boundaries to reduce coupling and contain fault propagation                  |
-| **World Continuity**   | Explores continuously evolving worlds grounded in explicit state, facts, and rules                         |
-| **Autonomy**           | Decouples world state from behavioral decision-making to explore goal-driven character autonomy            |
-
-## Public Architecture
-
-![Hydrogen Engine V1.0 public logical architecture](assets/architecture/02-logical-architecture-en.png)
-
-| Architectural Domain | Primary Responsibility                                           |
-| -------------------- | ---------------------------------------------------------------- |
-| **Kernel**           | Minimal microkernel infrastructure and plugin runtime foundation |
-| **Plugin System**    | Capability extension and modular system composition              |
-| **World**            | Maintains and evolves authoritative world state                  |
-| **Mind**             | Organizes autonomous character behavior                          |
-
-World exposes world state to Mind, while Mind submits action proposals back to World. Arrows in the diagrams denote logical information flows rather than concrete call paths; likewise, the Plugin System represents an architectural paradigm rather than a mandatory intermediate layer.
-
-### Additional Architecture Views
-
-> Note: **02 · Logical Architecture** is displayed above.
-
-#### 01 · System Context
-
-Engine boundary and conceptual external roles
-
-![01 · System Context](assets/architecture/01-system-context-en.png)
-
-#### 03 · Plugin Architecture
-
-Microkernel foundation and modular capability composition principles
-
-![03 · Plugin Architecture](assets/architecture/03-plugin-architecture-en.png)
-
-#### 04 · World–Mind Interaction
-
-Logical information flows between world state and action proposals
-
-![04 · World–Mind Interaction](assets/architecture/04-world-mind-en.png)
-
-[Explore the full architecture documentation →](docs/architecture.md)
-
-## Development Milestones
-
-| Date       | Day     | Milestone                   |
-| ---------- | ------- | --------------------------- |
-| 2026.09.01 | DAY 0   | Project initiated           |
-| 2026.12.07 | DAY 97  | V1.0 development completed  |
-| 2026.12.10 | DAY 100 | 100-day milestone (planned) |
-
-V1.0 marks a foundational engineering milestone rather than the culmination of the engine's development.
-
-## Project Status & Disclosure
-
-This repository serves as the public technical showcase for Hydrogen Engine, documenting its development milestones, design principles, and high-level architecture.
-
-- **Development Milestone:** V1.0 is a staged engineering milestone and does not represent a general-availability (GA) or finished product release.
-- **Non-Open-Source Repository:** Engine source code, SDKs, and internal technical materials are not publicly available; this is not an open-source engine repository.
-- **High-Level Abstraction:** Public architecture views intentionally omit internal implementation details and do not reflect actual deployment topologies, concrete interfaces, or a complete capability inventory.
-
-## Provisional Naming & Rights Notice
-
-All names referenced in this repository—including **Hydrogen Engine**, **Hydrogen Studio (氢工作室)**, and associated module or project identifiers—are provisional working titles and remain subject to change.
-
-If any name used herein inadvertently infringes upon your trademark or other legitimate rights, we sincerely apologize for any inconvenience caused. Please contact us at [sheep5506@gmail.com](mailto:sheep5506@gmail.com), and we will promptly review the matter and take appropriate remedial action.
+[English](README.en.md) · [公开技术架构](docs/architecture.zh-CN.md)
 
 ---
 
-<p align="center"><strong>The foundation is built · The exploration continues</strong></p>
-<p align="center">Hydrogen Engine · Hydrogen Studio</p>
+## 项目概述
+
+Hydrogen Engine 是氢工作室自主研发的微内核引擎，以高度精简的核心与全插件化架构为基石，将通用运行基础设施与具体能力实现解耦，使引擎能够按需组合与灵活扩展。
+
+依托这一架构，Hydrogen Engine 进一步探索持续演进的世界与角色自主行为，为未来的交互体验奠定技术基础。
+
+## FOUNDATION · 百日纪念短片
+
+一部时长 100 秒的纪念短片，记录 Hydrogen Engine 首个百日的研发历程。
+
+
+
+https://github.com/user-attachments/assets/24dc2407-4692-4cfc-b9be-6d146d09f492
+
+
+
+## 设计原则
+
+| 原则           | 架构方向                                               |
+| -------------- | ------------------------------------------------------ |
+| **微内核**     | 保持核心职责高度精简，将通用运行基础与具体能力实现解耦 |
+| **全插件化**   | 以插件作为能力扩展与系统组合的基本单元，支持按需装配   |
+| **模块隔离**   | 明确模块职责边界，降低系统耦合度并控制故障影响范围     |
+| **世界连续性** | 以世界状态、事实与规则为基石，探索可持续演进的世界     |
+| **自主性**     | 将世界状态与行为决策分离，探索目标驱动的角色自主行为   |
+
+## 公开技术架构
+
+![Hydrogen Engine V1.0 公开逻辑架构](assets/architecture/02-logical-architecture-zh.png)
+
+| 架构领域          | 核心职责                     |
+| ----------------- | ---------------------------- |
+| **Kernel**        | 微内核基础设施与插件运行基础 |
+| **Plugin System** | 能力扩展与模块化系统组合     |
+| **World**         | 维护与演进世界状态           |
+| **Mind**          | 组织角色的自主行为           |
+
+World 向 Mind 提供世界状态，Mind 向 World 提交行动提议。图示中的箭头仅表征逻辑信息流，而非具体调用链路；Plugin System 体现的是系统构建范式，而非固定介入的中间层。
+
+### 其他架构图
+
+> 注：**02 · 逻辑架构** 已在上方展示。
+
+#### 01 · 系统上下文
+
+引擎与外部概念角色的边界划分
+
+![01 · 系统上下文](assets/architecture/01-system-context-zh.png)
+
+#### 03 · 插件化架构
+
+微内核基础与模块化能力扩展的设计理念
+
+![03 · 插件化架构](assets/architecture/03-plugin-architecture-zh.png)
+
+#### 04 · World 与 Mind 的协作
+
+世界状态与行动提议之间的逻辑信息流
+
+![04 · World 与 Mind 的协作](assets/architecture/04-world-mind-zh.png)
+
+[阅读完整架构说明 →](docs/architecture.zh-CN.md)
+
+## 研发历程
+
+| 日期       | 节点    | 里程碑           |
+| ---------- | ------- | ---------------- |
+| 2026.09.01 | DAY 0   | 项目立项         |
+| 2026.12.07 | DAY 97  | V1.0 开发完成    |
+| 2026.12.10 | DAY 100 | 百日纪念（计划） |
+
+V1.0 标志着阶段性工程里程碑的达成，而非引擎研发的终点。
+
+## 项目状态与公开范围
+
+本仓库作为 Hydrogen Engine 的公开技术展示窗口，用于记录研发里程碑、阐述设计原则及呈现高层架构。
+
+- **阶段性里程碑**：V1.0 属于研发里程碑，不代表正式发行或成品交付。
+- **非开源仓库**：引擎源码、SDK 及内部技术资料暂未公开，本仓库并非引擎开源仓库。
+- **高层抽象呈现**：公开架构图隐去了内部实现细节，不代表实际部署形态、具体接口定义或完整能力清单。
+
+## 暂定命名与权益声明
+
+本仓库中所使用的全部名称——包括 **Hydrogen Engine**、**氢工作室** 及相关模块与项目代号——均为暂定工作名称，后续可能视情况调整。
+
+如上述任何名称无意中侵犯了您的商标权或其他合法权益，我们深表歉意。请通过 [sheep5506@gmail.com](mailto:sheep5506@gmail.com) 与我们联系，我们将在核实后第一时间妥善处理并作出相应调整。
+
+---
+
+<p align="center"><strong>基石已成，探索不止</strong></p>
+<p align="center">Hydrogen Engine · 氢工作室</p>

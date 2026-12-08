@@ -1,6 +1,6 @@
 # Public Architecture
 
-[Project Overview](../README.md) · [简体中文](architecture.zh-CN.md)
+[Project Overview](../README.en.md) · [简体中文](architecture.zh-CN.md)
 
 The following high-level architectural views describe Hydrogen Engine V1.0. They are intentionally abstract—they are not full C4 container or component diagrams, nor do they depict source-level dependencies, runtime processes, transport paths, or deployment topologies.
 

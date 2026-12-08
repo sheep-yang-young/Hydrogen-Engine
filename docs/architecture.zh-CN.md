@@ -1,6 +1,6 @@
 # 公开技术架构
 
-[返回项目概述](../README.zh-CN.md) · [English](architecture.md)
+[返回项目概述](../README.md) · [English](architecture.md)
 
 以下高层架构视图用于展示 Hydrogen Engine V1.0 的核心设计轮廓。这些视图并非完整的 C4 容器图或组件图，也不用于描述源码依赖关系、实际运行进程、通信链路或部署拓扑。
 

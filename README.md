@@ -18,7 +18,11 @@ Building upon this foundation, Hydrogen Engine explores continuously evolving wo
 
 A 100-second commemorative short film documenting the first 100 days of Hydrogen Engine's development.
 
-<!-- Insert the final English MP4 here using GitHub's web editor attachment upload. Keep the generated video URL alone in its paragraph. -->
+
+
+https://github.com/user-attachments/assets/aba0fff1-ad98-4937-b2aa-74650e1d0de3
+
+
 
 ## Design Principles
 
